@@ -1,8 +1,8 @@
 # Towards Reliable Solar Plant Generation Forecasting: Temporal Context Self-Attention Across Recurrent and Transformer Models
 
 **Supplementary Material for Review** — code, curated artifacts, and interactive
-dashboard supporting the manuscript submitted to *IEEE Transactions on Industrial
-Informatics*.
+dashboard supporting the manuscript submitted to *IEEE Transactions on Sustainable
+Energy*.
 
 This repository contains the complete research pipeline behind the **Temporal
 Context Self-Attention (TCSA)** mechanism proposed in the manuscript, together
@@ -15,7 +15,7 @@ to the code that produced it.
 
 ## ▶ Interactive Analytical Dashboard (live)
 
-### **https://xundullah.github.io/Demo--TCSA-SolarGen-Prediction/**
+### **https://xundullah.github.io/TCSA--SolarGen-Prediction-Demo/**
 
 This is the **IAD of Fig. 6** in the manuscript, and the single most direct way to
 inspect the results without running any code. The dashboard — *SPFS: Solar-Plant
